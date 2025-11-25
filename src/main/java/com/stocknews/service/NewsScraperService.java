@@ -51,6 +51,7 @@ public class NewsScraperService {
         List<Map<String, Object>> rawNews =
                 (List<Map<String, Object>>) response.getOrDefault("data", List.of());
 
+
         List<NewsDto> results = new ArrayList<>();
 
         for (Map<String, Object> item : rawNews) {
